@@ -1,0 +1,13 @@
+diff --git a/Source/ACE.Server/Command/Handlers/AdminCommands.cs b/Source/ACE.Server/Command/Handlers/AdminCommands.cs
+index d938ec3..a6d3575 100644
+--- a/Source/ACE.Server/Command/Handlers/AdminCommands.cs
++++ b/Source/ACE.Server/Command/Handlers/AdminCommands.cs
+@@ -2677,7 +2677,7 @@ public static void HandleCrack(ISession session, params string[] parameters)
+             {
+                 var objectId = new ObjectGuid((uint)session.Player.CurrentAppraisalTarget);
+                 var wo = session.Player.CurrentLandblock?.GetObject(objectId);
+-                if (wo is Lock @lock)
++                if (wo is ACE.Server.WorldObjects.Lock @lock)
+                 {
+                     var opening = openIt ? $" Opening {wo.WeenieType}." : "";
+                     string lockCode = LockHelper.GetLockCode(wo);

@@ -1,0 +1,10 @@
+{
+    "Name":  "Aelrynth.Overlay",
+    "Author":  "Aelrynth",
+    "Description":  "Custom-DAT support for stock clients: merges supplementary DATs on the server, serves them to patched clients over HTTP, and can require the client patch at login.",
+    "Version":  "1.0",
+    "Priority":  100,
+    "Enabled":  true,
+    "HotReload":  false,
+    "RegisterCommands":  true
+}

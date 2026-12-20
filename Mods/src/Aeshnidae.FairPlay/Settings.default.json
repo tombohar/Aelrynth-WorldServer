@@ -1,0 +1,26 @@
+{
+  "Enabled": true,
+  "ExemptAtOrAbove": "Developer",
+  "OneCharacterOutsideMarketplace": false,
+  "Marketplace": {
+    "Landblock": "016C",
+    "Cell": "016C01BC",
+    "AlsoInside": [ "016C" ],
+    "BounceMessage": "Only one of your characters may be outside the Marketplace at a time."
+  },
+  "BlockSameIpAllegiance": false,
+  "RecordLoginAddresses": true,
+  "FlagAccountsPerAddress": 3,
+  "FlagAddressesPerAccount": 5,
+  "HistoryDays": 90,
+  "SweepSeconds": 15,
+  "MaxConcurrentPerAddress": 0,
+  "MaxCharsPerAccount": 11,
+  "MaxAccountsPerAddress": 0,
+  "LinkAccountsBySharedAddress": true,
+  "FlagLinkedTrades": true,
+  "FlagGroundTransfers": true,
+  "FlagVendorHandovers": true,
+  "UseVpnLists": false,
+  "FlagVpnLogins": false
+}

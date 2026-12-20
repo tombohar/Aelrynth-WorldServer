@@ -1,0 +1,9 @@
+{
+  "SupplementaryDatDirectory": "SupplementaryDats",
+  "SupplementChangesIterations": false,
+  "OverlayHttpEnabled": true,
+  "OverlayHttpPort": 0,
+  "OverlayExportDirectory": "",
+  "ClientPatchDirectory": "ClientPatch",
+  "RequirePatchedClient": false
+}

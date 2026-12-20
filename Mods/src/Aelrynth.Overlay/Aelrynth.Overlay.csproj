@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Shared settings (TFM, ACE references, Harmony, output path) come from ..\..\Directory.Build.props. -->
+
+  <PropertyGroup>
+    <AssemblyName>Aelrynth.Overlay</AssemblyName>
+    <RootNamespace>Aelrynth.Overlay</RootNamespace>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="Meta.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Settings.default.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Shared settings (TFM, ACE references, Harmony, output path) come from
+    ..\..\Directory.Build.props. Add only mod-specific things here.
+  -->
+
+  <PropertyGroup>
+    <!--
+      These three must agree: project file name, AssemblyName, RootNamespace.
+      ModContainer looks for  Mods\<Name>\<Name>.dll  and resolves the entry
+      type as "<AssemblyName>.Mod". VerifyModLayout enforces it at build time.
+    -->
+    <AssemblyName>Aeshnidae.FairPlay</AssemblyName>
+    <RootNamespace>Aeshnidae.FairPlay</RootNamespace>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- ModManager refuses to load a folder without Meta.json next to the dll. -->
+    <None Update="Meta.json" CopyToOutputDirectory="PreserveNewest" />
+    <!-- The settings the old Aelrynth server ran with; Settings.json is created from this on first start if absent. -->
+    <None Update="Settings.default.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
